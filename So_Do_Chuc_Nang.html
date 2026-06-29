@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sơ Đồ Chức Năng - Machine Learning Pipeline</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f4f6f8;
+        }
+        .container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+        h2 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .instruction {
+            color: #666;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Sơ Đồ Chức Năng (ML Pipeline)</h2>
+        <div class="mermaid">
+            graph TD
+                A[Data Collecting <br> Thu thập 6 Datasets giáo dục] --> B[Data Preprocessing <br> Tiền xử lý dữ liệu]
+                
+                B --> B1[Xóa biến rò rỉ - vd: G1, G2]
+                B --> B2[Điền dữ liệu khuyết - Imputation]
+                B --> B3[Mã hóa & Chuẩn hóa - Encoding & Scaling]
+                
+                B3 --> C[Data Splitting <br> Chia tập Train 80% / Test 20%]
+                
+                C --> D[Model Training <br> Huấn luyện Mô hình]
+                D --> M1[Logistic Regression]
+                D --> M2[Decision Tree]
+                D --> M3[Random Forest]
+                D --> M4[Support Vector Machine - SVM]
+                D --> M5[K-Nearest Neighbors - KNN]
+                D --> M6[Gradient Boosting - XGBoost]
+                
+                M1 & M2 & M3 & M4 & M5 & M6 --> E[Model Evaluation <br> Đánh giá Mô hình]
+                
+                E --> E1[Đo lường Metrics: Accuracy, Precision, Recall, F1]
+                E --> E2[Xuất Biểu đồ: Confusion Matrix, Feature Importance]
+                
+                E1 & E2 --> F[Analyze Results <br> Phân tích & Tổng hợp kết quả]
+        </div>
+        <p class="instruction">💡 Bạn có thể dùng công cụ Snipping Tool hoặc chụp màn hình (Print Screen) phần sơ đồ này để dán trực tiếp vào Word/PowerPoint.</p>
+    </div>
+    <script>
+        mermaid.initialize({ startOnLoad: true, theme: 'default' });
+    </script>
+</body>
+</html>

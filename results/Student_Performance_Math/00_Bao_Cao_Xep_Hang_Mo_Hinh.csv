@@ -1,0 +1,7 @@
+Mô hình,Độ chính xác (Accuracy),Độ nhạy (Recall),Độ chuẩn (Precision),F1-Score
+SVM,0.8308,0.9545,0.8607,0.9052
+KNN,0.8077,0.9273,0.8571,0.8908
+Random Forest,0.8,0.9182,0.8559,0.886
+Logistic Regression,0.7923,0.8909,0.8673,0.8789
+Decision Tree,0.7846,0.8909,0.8596,0.875
+Gradient Boosting (XGBoost),0.7846,0.8909,0.8596,0.875
